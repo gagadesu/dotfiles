@@ -1,4 +1,4 @@
-{{- if eq .hostname "MBP" }}
+{{- if eq .hostname "mbp" }}
 # Upload with transfer.sh
 tmp_up () {
   local download_url=$(curl --upload-file ./$1 https://transfer.sh/$1)

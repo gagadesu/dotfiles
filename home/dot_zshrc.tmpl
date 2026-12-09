@@ -247,3 +247,8 @@ fi
 # =============================================================================
 znap source zdharma-continuum/fast-syntax-highlighting
 #zprof
+{{- if eq .hostname "mbp" }}
+
+# opencode
+export PATH=/Users/gagadesu/.opencode/bin:$PATH
+{{- end }}
